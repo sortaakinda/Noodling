@@ -3,4 +3,6 @@ project(noodling C)
 
 set(CMAKE_C_STANDARD 11)
 
-add_executable(noodling main.c)
+add_executable(noodling main.c
+        main.h
+        stm32f446xx.h)
