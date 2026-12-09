@@ -1,1 +1,3 @@
-void EXTI4_IRQHandler(void);
+#include "global.h"
+
+void EXTI15_10_IRQHandler(void);
