@@ -160,6 +160,30 @@ main.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/noodling.dir/build.make CMakeFiles/noodling.dir/main.c.s
 .PHONY : main.c.s
 
+nvic.obj: nvic.c.obj
+.PHONY : nvic.obj
+
+# target to build an object file
+nvic.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/noodling.dir/build.make CMakeFiles/noodling.dir/nvic.c.obj
+.PHONY : nvic.c.obj
+
+nvic.i: nvic.c.i
+.PHONY : nvic.i
+
+# target to preprocess a source file
+nvic.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/noodling.dir/build.make CMakeFiles/noodling.dir/nvic.c.i
+.PHONY : nvic.c.i
+
+nvic.s: nvic.c.s
+.PHONY : nvic.s
+
+# target to generate assembly for a file
+nvic.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/noodling.dir/build.make CMakeFiles/noodling.dir/nvic.c.s
+.PHONY : nvic.c.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -173,6 +197,9 @@ help:
 	@echo "... main.obj"
 	@echo "... main.i"
 	@echo "... main.s"
+	@echo "... nvic.obj"
+	@echo "... nvic.i"
+	@echo "... nvic.s"
 .PHONY : help
 
 

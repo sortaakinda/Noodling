@@ -9,10 +9,16 @@ void EXTI15_10_IRQHandler(void) {
         
         // Toggle the LED state
         led_on = !led_on;
+    }
+}
 
-        if (led_on)
-            GPIOA->BSRR = (1U << LED_PIN);
-        else
-            GPIOA->BSRR = (1U << (LED_PIN + 16U));
+void EXTI0_IRQHandler(void) {
+    // Check if the interrupt was triggered by the rotary encoder pin
+    if (EXTI->PR & (1U << ROTARY_A_PIN)) {
+        // Clear the pending interrupt flag
+        EXTI->PR = (1U << ROTARY_A_PIN);
+        
+        // Toggle the LED state
+        led_on = !led_on;
     }
 }
